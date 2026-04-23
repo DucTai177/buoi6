@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rikkei Bookstore</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./bai10.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Rikkei BookStore</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Trang chủ</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Sách Mới</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Khuyến Mãi</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container my-5">
+      <h2 class="text-center fw-bold mb-5">Sách Nổi Bật</h2>
+
+      <div class="row row-cols-1 row-cols-md-2 g-4">
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="https://tse4.mm.bing.net/th/id/OIP.A2U6XMlygZ7DLEwf2RAbaAHaE8?pid=Api&P=0&h=180"
+              class="card-img-top"
+              alt="Sách 1"
+            />
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Hành Trình Về Phương Đông</h5>
+              <p class="card-text text-muted small">
+                Một tác phẩm kinh điển khám phá những giá trị tâm linh và triết
+                lý đặc sắc của phương Đông qua góc nhìn của các học giả phương
+                Tây.
+              </p>
+              <button
+                class="btn btn-primary w-100"
+                data-bs-toggle="modal"
+                data-bs-target="#cartModal"
+              >
+                Mua ngay
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="https://tse4.mm.bing.net/th/id/OIP.jTF90WlOLc9ADQOP7fskIQHaHa?pid=Api&P=0&h=180"
+              class="card-img-top"
+              alt="Sách 2"
+            />
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Đắc Nhân Tâm</h5>
+              <p class="card-text text-muted small">
+                Cuốn sách nổi tiếng nhất mọi thời đại về nghệ thuật giao tiếp,
+                thu phục lòng người và xây dựng các mối quan hệ thành công.
+              </p>
+              <button
+                class="btn btn-primary w-100"
+                data-bs-toggle="modal"
+                data-bs-target="#cartModal"
+              >
+                Mua ngay
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="cartModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-success text-white">
+            <h5 class="modal-title">Thành công</h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body text-center py-4">
+            <p class="fs-5">🎉 Đã thêm sản phẩm vào giỏ hàng thành công!</p>
+          </div>
+          <div class="modal-footer justify-content-center">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Tiếp tục mua sắm
+            </button>
+            <button type="button" class="btn btn-success">Đến giỏ hàng</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

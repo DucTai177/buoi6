@@ -1,0 +1,45 @@
+
+.event-card {
+  max-width: 800px;
+  border-radius: 12px;
+  border: none;
+  border-top: 4px solid #b22234;
+}
+
+.event-title {
+  color: #b22234; 
+}
+
+
+.btn-dang-ky {
+  background-color: #b22234;
+  color: white;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-dang-ky:hover {
+  background-color: #8b1a29;
+  color: white;
+}
+
+
+.btn-chi-tiet {
+  background-color: transparent;
+  color: #444;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+.btn-chi-tiet:hover {
+  background-color: #212529; 
+  color: white;
+  border-color: #212529;
+}
+
+
+@media (max-width: 768px) {
+  .event-card img {
+    height: 200px !important;
+  }
+}

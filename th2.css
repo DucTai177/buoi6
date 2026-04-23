@@ -1,0 +1,14 @@
+body {
+  background-color: #ffffff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.banner-section {
+  padding: 20px;
+}
+
+
+.banner-section img {
+  max-height: 600px;
+  width: auto;
+}
